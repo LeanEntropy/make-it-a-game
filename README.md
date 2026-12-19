@@ -2,7 +2,7 @@
 
 Give **[MakeItAGame.md](MakeItAGame.md)** to any coding agent (Claude, Codex, Gemini and others) with a picture or an idea, and it builds a **game**, not just an impressive yet flat tech demo. Something you can have fun with: play, lose, retry and get better at.
 
-It isn't tied to an engine (web, Godot, Unity) or a provider, though so far I've tested this version only with browser games. By default it spends $0 on paid services.
+It isn't tied to an engine (web, Godot, Unity) or a provider, though so far I've tested this version only with browser games. By default it spends $0 on paid services. It was tested initially with GPT Astra 6.3, Claude Opus 5.5 and Fable 5.2.
 
 If what you want is to challenge newly released models to make games, this gives you a much better shot at a game worth replaying.
 
