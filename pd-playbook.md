@@ -4,7 +4,7 @@ How to make a game look, sound and run like the owner's picture, and how to chec
 
 **Contents:** [Core](#core-read-all-of-this-before-any-code) · [0 How to work](#0-how-to-work) · [1 Plan the whole game](#1-plan-the-whole-game) · [2 The paid route: offer it once](#2-the-paid-route-offer-it-once) · [3 Lock the look](#3-lock-the-look) · [4 Prompting moves](#4-prompting-moves) · [5 Lettering, logo and icon](#5-lettering-logo-and-icon) · [6 Places from the running game](#6-places-from-the-running-game) · [7 Cutting: key colours and alpha](#7-cutting-key-colours-and-alpha) · [8 Sheets that code cuts apart](#8-sheets-that-code-cuts-apart) · [9 Contact sheets](#9-contact-sheets) · [10 Surfaces](#10-surfaces) · [11 2D sizing, pixel art and animation](#11-2d-sizing-pixel-art-and-animation) · [12 The hero character](#12-the-hero-character) · [13 3D kit built by script](#13-3d-kit-built-by-script) · [14 FX](#14-fx) · [15 Sound effects](#15-sound-effects) · [16 Music](#16-music) · [17 The capture harness](#17-the-capture-harness) · [18 Matching the picture](#18-matching-the-picture) · [19 Judging a capture](#19-judging-a-capture) · [20 Frame time](#20-frame-time) · [21 Design skeleton and the first 30 seconds](#21-design-skeleton-and-the-first-30-seconds) · [22 Spend, jobs and stop rules](#22-spend-jobs-and-stop-rules) · [23 Trouble table](#23-trouble-table) · [24 Before you ship](#24-before-you-ship)
 
-*MIT licensed. Based on the PlayDreams harness and in part on advice from* Making games with fal: a playbook for agents, *. Published by Civax.*
+*MIT licensed. Based on the PlayDreams harness and in part on advice from* Making games with fal: a playbook for agents. *Published by Civax.*
 
 ---
 
