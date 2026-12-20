@@ -1,3 +1,5 @@
+![Make It A Game .md: One-Shot Games, Not Tech Demos](assets/banner.webp)
+
 # Make It A Game
 
 Give **[MakeItAGame.md](MakeItAGame.md)** to any coding agent (Claude, Codex, Gemini and others) with a picture or an idea, and it builds a **game**, not just an impressive yet flat tech demo. Something you can have fun with: play, lose, retry and get better at.
